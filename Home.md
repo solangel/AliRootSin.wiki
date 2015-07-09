@@ -6,6 +6,9 @@ an choose the option one.
 
 ### → Run the example simulation:
 Entrar a la carpera de ejemplos de prueba y simular eventos de colisiones protón-protón 					
-`AliRoot/alicesw/aliroot/git/test/ppbe`
+`AliRoot/alicesw/aliroot/git/test/ppbench`
+.
+.
+.
 
 
